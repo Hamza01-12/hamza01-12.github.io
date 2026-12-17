@@ -248,13 +248,84 @@ footer a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:
   .cc-action{justify-self:start}
   .contact{padding-bottom:80px}
 }
+
+/* Julianna-inspired editorial recreation, adapted for Hamza */
+:root{--bg:#faf9f6;--paper:#fff;--ink:#111;--muted:#6b6b6b;--line:#e5e2da;--accent:#111}
+body{background:var(--bg);font-size:16.5px}
+.wrap{width:min(1120px,100% - 56px)}
+.nav{background:color-mix(in srgb,var(--bg) 82%,transparent);border-bottom:1px solid var(--line)}
+.brand{align-items:center;gap:10px;font-size:16px}
+.avatar{width:36px;height:36px;border-radius:50%;object-fit:cover;border:1px solid var(--line)}
+.brand small{margin-left:2px}
+.hero{padding:88px 0 0}
+.hero-in{display:block}
+.hero-visual{display:none}
+.availability{color:var(--muted);font-weight:500}
+h1{font-size:clamp(46px,7.2vw,88px);line-height:1.08;letter-spacing:-.035em;font-weight:650;max-width:11.5em;margin:26px 0 30px}
+h1 span{display:inline}
+.word-img{display:inline-block;width:1.9em;height:.72em;object-fit:cover;border-radius:999px;vertical-align:-.08em;margin:0 .06em;border:1px solid var(--line)}
+.role{font-size:clamp(20px,2.4vw,27px);font-weight:600}
+.tagline{color:var(--muted)}
+.lede{max-width:42em;font-size:18px}
+.btn{border-color:#111;background:#fff}
+.btn-primary{background:#111;color:#fff}
+.btn-primary:hover{background:#333;border-color:#333}
+.btn-ghost:hover{background:#111;color:#fff}
+.stats{margin-top:64px}
+.stats-in{gap:14px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px}
+.stat:not(:first-child){padding-left:24px}
+.stat strong{font-size:36px}
+section{padding-top:96px}
+.sec-head{display:block;margin-bottom:40px}
+.sec-head h2{font-size:clamp(34px,4.6vw,56px);letter-spacing:-.03em;font-weight:650}
+.sec-head>p:last-child{margin-top:14px;font-size:19px;max-width:38em}
+.sec-head>p:last-child::first-letter{font-style:italic}
+.exp-list{gap:18px}
+.exp,.exp:nth-child(even){grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;padding:28px;border:1px solid var(--line);border-radius:28px;background:#eef0fb}
+.exp:nth-child(even){background:#e9f4ee}
+.exp:nth-child(even) .exp-media{order:0}
+.exp-media img{border-radius:20px;transform:rotate(-1deg)}
+.exp-block li{border-top-color:rgba(0,0,0,.08)}
+.tags{gap:8px}
+.tag{border:1px solid #111;border-radius:999px;padding:5px 12px;color:#111;background:rgba(255,255,255,.55);font-size:13px}
+.tag:not(:last-child)::after{content:none}
+.filters button{border-color:#111;color:#111;background:#fff;padding:9px 18px}
+.filters button[aria-pressed="true"]{background:#111;color:#fff}
+.grid{grid-template-columns:1fr;gap:18px}
+.card,.card:nth-child(n){grid-column:1;margin-top:0;display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:36px;align-items:center;padding:28px;border:1px solid var(--line);border-radius:28px;transition:background .35s ease-out}
+.card:nth-child(1){background:#e8ecfb}.card:nth-child(2){background:#e3f0f7}.card:nth-child(3){background:#e6f3ea}
+.card:nth-child(4){background:#fbeadd}.card:nth-child(5){background:#f7f0d8}.card:nth-child(6){background:#efe9f7}.card:nth-child(7){background:#e9f2ef}
+.card:hover{filter:saturate(1.25) brightness(.985)}
+.card-media{border-radius:20px}
+.card-media img{aspect-ratio:16/11;border-radius:20px;transform:rotate(-1.2deg) scale(1.02)}
+.card:hover .card-media img{transform:rotate(0) scale(1.04)}
+.card:nth-child(even) .card-media img{transform:rotate(1.2deg) scale(1.02)}
+.card-cat{margin-top:0;color:var(--muted)}
+.card-body{padding-top:8px}
+.card-body h3{font-size:clamp(26px,3vw,36px);font-weight:650}
+.skill{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px 28px;margin-bottom:12px}
+.edu-item,.lang-row{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin-bottom:10px}
+.seek{background:#f3efe4;border:1px solid var(--line);border-radius:28px;padding:36px}
+.seek-roles span{border:1px solid #111;border-radius:999px;padding:6px 13px;color:#111;background:#fff}
+.seek-roles span:not(:last-child)::after{content:none}
+.contact h2{font-size:clamp(42px,6.4vw,80px);max-width:11em}
+.ccard{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px 28px;margin-bottom:12px;min-height:44px}
+.ccard:hover strong{color:#111;text-decoration:underline;text-underline-offset:4px}
+.signature{font-size:clamp(120px,24vw,340px);line-height:.78;letter-spacing:-.05em;font-weight:700;color:#ece9e1;text-align:left;margin:70px auto -0.18em;width:min(1120px,100% - 56px);overflow:hidden;white-space:nowrap;user-select:none}
+footer{background:var(--bg);position:relative}
+.to-top{position:fixed;right:22px;bottom:22px;z-index:60;width:48px;height:48px;border-radius:50%;background:#111;color:#fff;display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:20px;transition:transform .12s ease-out,background .2s}
+.to-top:hover{background:#333}.to-top:active{transform:scale(.94)}
+@media(max-width:1024px){.exp,.exp:nth-child(even){grid-template-columns:1fr}.card{grid-template-columns:1fr;gap:24px}}
+@media(max-width:720px){.wrap{width:calc(100% - 36px)}.hero{padding-top:52px}h1{font-size:clamp(40px,12vw,58px)}.word-img{width:1.7em}.stats-in{grid-template-columns:1fr 1fr}.exp,.card,.seek{padding:20px;border-radius:22px}section{padding-top:72px}.signature{width:calc(100% - 36px)}}
+@media(prefers-reduced-motion:reduce){.card-media img,.card:hover .card-media img{transform:none}.to-top{transition:none}}
 </style>
 </head>
 <body>
 
 <nav class="nav">
   <div class="wrap nav-in">
-    <a class="brand" href="#top">
+    <a class="brand" href="#top"><img class="avatar" data-clone="0" alt="" />
       <span>Hamza El Hamraoui<small data-fr="Systèmes embarqués" data-en="Embedded systems">Systèmes embarqués</small></span>
     </a>
     <div class="nav-links">
@@ -275,7 +346,7 @@ footer a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:
   <div class="wrap hero-in">
     <div>
       <p class="availability"><span data-fr="Disponible dès maintenant · Bordeaux, mobile en France" data-en="Available now · Bordeaux, open to relocate in France">Disponible dès maintenant · Bordeaux, mobile en France</span></p>
-      <h1><span>Hamza</span><span>El Hamraoui</span></h1>
+      <h1><span data-fr="Salut, je suis" data-en="Hi, I’m">Salut, je suis</span> Hamza <img class="word-img" data-clone="1" alt="" /> <span data-fr="ingénieur" data-en="an embedded">ingénieur</span> <img class="word-img" data-clone="3" alt="" /> <span data-fr="systèmes embarqués" data-en="systems engineer">systèmes embarqués</span></h1>
       <p class="role" data-fr="Ingénieur en électronique et systèmes embarqués" data-en="Electronics and embedded systems engineer">Ingénieur en électronique et systèmes embarqués</p>
       <p class="tagline" data-fr="De la carte au firmware" data-en="From the board to the firmware">De la carte au firmware</p>
       <p class="lede" data-fr="Diplômé de l’ENSEIRB-MATMECA, je cherche mon premier poste en logiciel embarqué, firmware, Linux embarqué, C/C++ ou FPGA. J’ai fait mon stage de fin d’études sur le logiciel de vol du nanosatellite NanoNAASC." data-en="A graduate of ENSEIRB-MATMECA, I am looking for my first position in embedded software, firmware, embedded Linux, C/C++ or FPGA. I did my final internship on the flight software of the NanoNAASC nanosatellite.">Diplômé de l’ENSEIRB-MATMECA, je cherche mon premier poste en logiciel embarqué, firmware, Linux embarqué, C/C++ ou FPGA. Mon stage de fin d’études sur le nanosatellite NanoNAASC m’a appris à travailler sur un système réel, avec de vraies contraintes et beaucoup de rigueur.</p>
@@ -626,6 +697,8 @@ footer a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:
   </section>
 </main>
 
+<div class="signature" aria-hidden="true">Hamza</div>
+<a class="to-top" href="#top" aria-label="Retour en haut / Back to top">↑</a>
 <footer>
   <div class="wrap foot-in">
     <span>© 2026 Hamza El Hamraoui · <span data-fr="Ingénieur systèmes embarqués, Bordeaux" data-en="Embedded systems engineer, Bordeaux">Ingénieur systèmes embarqués, Bordeaux</span></span>
@@ -710,5 +783,6 @@ footer a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:
   }
 })();
 </script>
+<script>(function(){var all=document.querySelectorAll('img[src^="data:image"]');document.querySelectorAll('img[data-clone]').forEach(function(el){var src=all[+el.getAttribute('data-clone')];if(src)el.src=src.src;});})();</script>
 </body>
 </html>
