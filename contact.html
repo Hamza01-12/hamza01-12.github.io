@@ -29,7 +29,36 @@ footer{border-top:1px solid #e3ddd2;padding:32px 20px 8px;color:#6b6459}
 .filter{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:26px auto}.contact a{font-weight:800;word-break:break-word}
 @media(max-width:720px){main{padding:36px 16px 60px}.brand{margin-right:0;width:100%}.pastel{padding:24px 10px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
-@media(prefers-reduced-transparency:reduce){nav{background:#f7f4ee;backdrop-filter:none}}</style></head><body><nav><div class="navin"><a class="brand" href="index.html">Hamza El Hamraoui</a><a href="index.html" data-en="Home">Accueil</a><a href="experience.html" data-en="Experience">Expérience</a><a href="projets.html" data-en="Projects">Projets</a><a href="competences.html" data-en="Skills">Compétences</a><a href="contact.html" data-en="Contact">Contact</a><span class="lang"><button data-lang="fr" class="active">FR</button> <button data-lang="en">EN</button></span></div></nav><main><h1 class="page">Contact</h1><p class="lead" data-en="Looking for a first role in embedded systems.">Pour un premier poste en systèmes embarqués.</p>
+@media(prefers-reduced-transparency:reduce){nav{background:#f7f4ee;backdrop-filter:none}}</style><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet"><style id="v2">
+body{background:#eef1ec;color:#10201b}
+nav{background:rgba(238,241,236,.72);border:0;box-shadow:0 1px 0 rgba(16,32,27,.1)}
+.brand{font-stretch:118%}
+.navin a:not(.brand){padding:8px 12px;border-radius:999px;transition:background .2s,transform .1s ease-out}
+.navin a:not(.brand):hover{background:#dde5dc}.navin a:active{transform:scale(.96)}
+.navin a[aria-current]{background:#0d2b23;color:#fff}
+h1,h2{font-stretch:118%;text-wrap:balance}p{text-wrap:pretty}
+.btn,.lang button,.filter button{border-color:#10201b}
+.btn.primary,.filter button.active,.lang button.active{background:#0d2b23;border-color:#0d2b23;color:#fff}
+.card{border:0;border-radius:18px;box-shadow:0 0 0 1px rgba(16,32,27,.1);transition:box-shadow .2s,transform .1s ease-out,opacity .5s}
+.card:hover{box-shadow:0 0 0 2px #a94d19}.card:active{transform:scale(.985)}
+a:focus-visible,button:focus-visible{outline-color:#a94d19}
+.pastel{border:0;border-radius:20px}
+footer{background:#0d2b23;color:#c5d4cc;border:0}.signature{color:#1d4438}
+.board{background:#0d2b23;color:#f1f5ee;border-radius:28px;padding:clamp(22px,5vw,56px);text-align:left}
+.board h1{font-size:clamp(2.6rem,8vw,5.8rem);line-height:.98;letter-spacing:-.035em;margin:.2em 0;font-weight:850}
+.board h2{color:#f0ad6c;margin:0;font-size:clamp(1.2rem,3vw,1.8rem)}
+.board .lead{margin:18px 0;color:#c5d4cc}.board .eyebrow{color:#c5d4cc;margin:0}
+.board .actions{justify-content:flex-start;margin:24px 0}
+.board .btn{border-color:#f1f5ee}.board .btn.primary{background:#f0ad6c;border-color:#f0ad6c;color:#10201b}
+#scope{display:block;width:100%;height:110px;touch-action:pan-y;cursor:crosshair}
+.read{margin:4px 0 0;color:#c5d4cc;font-variant-numeric:tabular-nums;min-height:1.6em}
+.board~section .grid{grid-template-columns:repeat(6,1fr)}
+.board~section .card{grid-column:span 2;text-align:left}
+.board~section .card:nth-child(-n+2){grid-column:span 3;padding:38px}
+.board~section .card:nth-child(2){background:#dfe8df}
+.board~section .card:last-child{grid-column:1/-1}
+@media(max-width:720px){.board~section .card:nth-child(n){grid-column:1/-1}.navin{gap:4px}.navin a:not(.brand){padding:8px}}
+</style></head><body><nav><div class="navin"><a class="brand" href="index.html">Hamza El Hamraoui</a><a href="index.html" data-en="Home">Accueil</a><a href="experience.html" data-en="Experience">Expérience</a><a href="projets.html" data-en="Projects">Projets</a><a href="competences.html" data-en="Skills">Compétences</a><a href="contact.html" data-en="Contact">Contact</a><span class="lang"><button data-lang="fr" class="active">FR</button> <button data-lang="en">EN</button></span></div></nav><main><h1 class="page">Contact</h1><p class="lead" data-en="Looking for a first role in embedded systems.">Pour un premier poste en systèmes embarqués.</p>
 <section><div class="grid contact">
 <div class="card reveal"><h3>E-mail</h3><p><a href="mailto:hamzaelhamraoui10@gmail.com">hamzaelhamraoui10@gmail.com</a></p></div>
 <div class="card reveal"><h3 data-en="Phone">Téléphone</h3><p><a href="tel:+33745947649">+33 7 45 94 76 49</a></p></div>
@@ -38,4 +67,17 @@ footer{border-top:1px solid #e3ddd2;padding:32px 20px 8px;color:#6b6459}
 function setLang(l){document.documentElement.lang=l;document.querySelectorAll('[data-en]').forEach(e=>{if(!e.dataset.fr)e.dataset.fr=e.textContent;e.textContent=l==='en'?e.dataset.en:e.dataset.fr});btns.forEach(b=>b.classList.toggle('active',b.dataset.lang===l));try{localStorage.setItem('lang',l)}catch(e){}}
 btns.forEach(b=>b.onclick=()=>setLang(b.dataset.lang));try{setLang(localStorage.getItem('lang')||'fr')}catch(e){setLang('fr')}
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.1});document.querySelectorAll('.reveal').forEach(e=>io.observe(e));
-document.querySelectorAll('.filter button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.filter button').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.querySelectorAll('[data-cat]').forEach(c=>c.style.display=(b.dataset.f==='all'||c.dataset.cat===b.dataset.f)?'':'none')});</script></body></html>
+document.querySelectorAll('.filter button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.filter button').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.querySelectorAll('[data-cat]').forEach(c=>c.style.display=(b.dataset.f==='all'||c.dataset.cat===b.dataset.f)?'':'none')});</script><script>(()=>{const here=location.pathname.split('/').pop()||'index.html';document.querySelectorAll('.navin a:not(.brand)').forEach(a=>{if(a.getAttribute('href')===here)a.setAttribute('aria-current','page')});
+const c=document.getElementById('scope');if(!c)return;const g=c.getContext('2d'),r=document.getElementById('read'),txt='HAMZA';
+const bits=[...txt].flatMap(ch=>[0,...Array.from({length:8},(_,i)=>ch.charCodeAt(0)>>i&1),1]);
+let w=0,x=0,t=0,raf=0;
+function draw(){const s=w/bits.length,i=Math.max(0,Math.min(bits.length-1,Math.floor(x/s))),f=Math.floor(i/10);g.clearRect(0,0,w,110);
+g.fillStyle='rgba(240,173,108,.16)';g.fillRect(f*10*s,8,10*s,94);
+g.strokeStyle='#f0ad6c';g.lineWidth=2;g.beginPath();bits.forEach((b,k)=>{const y=b?32:88;k?g.lineTo(k*s,y):g.moveTo(0,y);g.lineTo((k+1)*s,y)});g.stroke();
+g.fillStyle='#f1f5ee';g.font='700 14px Archivo,sans-serif';g.textAlign='center';[...txt].forEach((ch,k)=>g.fillText(ch,(k*10+5)*s,20));g.fillRect(x,8,1,94);return[f,i]}
+function size(){const d=devicePixelRatio||1;w=c.clientWidth;c.width=w*d;c.height=110*d;g.setTransform(d,0,0,d,0,0);x=t=Math.min(t,w);draw()}
+function step(){x+=(t-x)*.25;draw();raf=Math.abs(t-x)>.5?requestAnimationFrame(step):0}
+function move(e){t=Math.max(0,Math.min(w-1,e.clientX-c.getBoundingClientRect().left));const s=w/bits.length,i=Math.floor(t/s),ch=txt[Math.floor(i/10)];
+r.removeAttribute('data-en');r.textContent="'"+ch+"' = 0x"+ch.charCodeAt(0).toString(16).toUpperCase()+' · bit '+i%10+' : '+bits[i];
+if(matchMedia('(prefers-reduced-motion:reduce)').matches){x=t;draw()}else if(!raf)step()}
+c.onpointermove=c.onpointerdown=move;addEventListener('resize',size);size();document.fonts.ready.then(draw)})();</script></body></html>
